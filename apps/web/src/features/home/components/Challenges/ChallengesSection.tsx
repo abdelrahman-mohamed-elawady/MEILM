@@ -4,11 +4,8 @@ import ProjectCard from "@/features/portfolio/components/ProjectCard";
 
 export function ChallengesSection() {
   return (
-    <section
-      id="challenges"
-      className="bg-white px-2.5 py-10  md:px-5 md:py-20"
-    >
-      <div className="relative  overflow-hidden bg-neutral-100 -mx-2.5 -my-10 mb-5  h-[35vh] md:-mx-5 md:-py-20 md:mb-10 md:h-[55vh]  ">
+    <section id="challenges" className="bg-white px-2.5  md:px-5 ">
+      <div className="relative  overflow-hidden bg-neutral-100 -mx-2.5  mb-5  h-[35vh] md:-mx-5 md:-py-20 md:mb-10 md:h-[55vh]  ">
         <Image
           src="/images/banners/challenges.svg"
           alt="A visual showcase of challenging creative projects"
@@ -30,7 +27,7 @@ export function ChallengesSection() {
         </p>
       </div>
 
-      <div className=" grid grid-cols-2 gap-x-1.25 gap-y-2.5 -mx-2.5  md:-mx-5  md:grid-cols-4 md:gap-x-2.5 md:gap-y-5">
+      <div className=" grid grid-cols-2 gap-x-1 gap-y-4 -mx-1.5  md:-mx-2.5  md:grid-cols-4 md:gap-x-2.5 md:gap-y-6">
         {projects.map((project) => (
           <ProjectCard key={project.id} project={project} />
         ))}

@@ -15,7 +15,7 @@ export default function ProjectGrid({ projects }: ProjectGridProps) {
   }
 
   return (
-    <div className="grid grid-cols-2 gap-x-3 gap-y-9 md:grid-cols-3 md:gap-x-5 md:gap-y-12">
+    <div className="grid grid-cols-2 md:grid-cols-4 gap-x-1 gap-y-7 md:gap-x-5 md:gap-y-10">
       {projects.map((project) => (
         <ProjectCard key={project.id} project={project} />
       ))}

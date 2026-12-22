@@ -18,7 +18,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
         />
       </div>
-      <div className=" flex items-baseline justify-between  mt-2 gap-2  mt-4 md:gap-4">
+      <div className=" flex items-baseline justify-between  mt-1 gap-2  mt-2 md:gap-4">
         <h2 className="text-black/80 font-light text-[14px] md:text-[16px]">{project.title}</h2>
        
       </div>

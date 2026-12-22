@@ -13,7 +13,7 @@ export default function CategoryCard({ category }: CategoryCardProps) {
       className="group block w-full"
       aria-label={`Explore ${category.name}`}
     >
-      <div className="relative aspect-[1/1] overflow-hidden bg-neutral-100">
+      <div className="relative aspect-[1/1.3] overflow-hidden bg-neutral-100">
         <Image
           src={category.image}
           alt={category.name}
@@ -22,7 +22,6 @@ export default function CategoryCard({ category }: CategoryCardProps) {
           className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
         />
       </div>
-      <h3 className="font-light  text-black/80 mt-2 text-[14px] md:mt-3 md:text-[16px]">{category.name}</h3>
     </Link>
   );
 }

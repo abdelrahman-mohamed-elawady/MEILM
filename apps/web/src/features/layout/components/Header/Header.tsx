@@ -1,11 +1,39 @@
-import AnnouncementBar from "./AnnouncementBar/AnnouncementBar";
-import NavBar from "./NavBar/NavBar";
+"use client";
+
+import Logo from "../Logo/Logo";
+import Menu from "./Menu";
+import { useHeader } from "./useHeader";
 
 export default function Header() {
+  const {
+    announcements,
+    activeIndex,
+    isAnnouncementVisible,
+    isOpen,
+    toggleMenu,
+    closeMenu,
+    isWhite,
+  } = useHeader();
+
   return (
-    <>
-      <AnnouncementBar />
-      <NavBar />
+   
+    < >
+  
+
+      <nav
+        aria-label="Main navigation"
+        className={`sticky top-0 z-[100] -mb-10 md:-mb-15 grid grid-cols-[1fr_auto_1fr] items-center text-black w-full h-10 px-2.5 md:h-15 md:px-3.5 transition-colors duration-300 ${
+          isWhite ? "bg-white" : "bg-transparent"
+        }`}
+      >
+        <div className="flex items-center justify-start">
+          <Menu isOpen={isOpen} onToggle={toggleMenu} onClose={closeMenu} />
+        </div>
+
+        <Logo />
+
+        <div className="flex items-center justify-end" />
+      </nav>
     </>
   );
 }

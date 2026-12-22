@@ -1,35 +1,32 @@
 import Image from "next/image";
+
 export function OurStorySection() {
   return (
-    <section
-      id="our-story"
-      className="bg-[#FFFBF6] px-5 py-14 sm:px-8 md:px-10 md:py-20"
-    >
-      {/* Image */}
-      <div className="mt-10 w-full md:mt-14">
-        <Image
-          src="/MEIL.svg"
-          alt="MEILM Our Story"
-          width={80}
-          height={20}
-          
-        />
-      </div>
+    <section id="our-story" className="bg-white px-5 py-20  md:px-10 md:py-40">
+      <div className="mx-auto max-w-7xl">
+        {/* Image */}
+        <div className="relative mx-auto aspect-[16/9] w-full overflow-hidden">
+          <Image
+            src="/images/our-story.jpg"
+            alt="MEILM Brand Philosophy"
+            fill
+            priority={false}
+            sizes="(max-width: 768px) 100vw, 1200px"
+            className="object-cover bg-neutral-100"
+          />
+        </div>
 
-      {/* Story */}
-      <div className=" mt-10 max-w-5xl">
-        <p className="  text-[16px] font-light leading-relaxed text-neutral-800 md:mt-4 md:text-[20px] md:leading-relaxed">
-          MEILM began with the belief that every idea has a story worth telling.
-          We bring together curiosity and craftsmanship to transform challenges
-          into clear, honest, and meaningful visual identities.
-        </p>
-      </div>
+        {/* Content */}
+        <div className="mx-auto mt-9 max-w-2xl text-center md:mt-14">
+          <h2 className=" text-[26px] font-light tracking-[1px] text-neutral-900 sm:text-4xl md:text-5xl">
+            Made to Matter
+          </h2>
 
-      {/* Signature */}
-      <div className="mt-12 w-full md:mt-16">
-        <p className=" text-[14px] text-neutral-700 md:text-[16px]">
-          We believe in the power of an idea.
-        </p>
+          <p className="mx-auto mt-5 max-w-xl text-[13px] font-light leading-7 text-neutral-600 sm:text-sm md:mt-7 md:text-base md:leading-8">
+            Not more but better We believe meaningful design comes from clarity
+            intention and simplicity
+          </p>
+        </div>
       </div>
     </section>
   );

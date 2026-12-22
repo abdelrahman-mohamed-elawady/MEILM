@@ -21,7 +21,7 @@ export default function CampaignSection() {
       {mediaType === "image" ? (
         <img
           src={image}
-          alt="MEILM Campaign"
+          alt=""
           className="absolute inset-0 w-full h-full object-cover"
         />
       ) : (
