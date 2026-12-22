@@ -24,7 +24,7 @@ export default function CategoriesSection() {
         {/* Section Information */}
         <div className="flex min-w-0 flex-col gap-2 md:gap-10">
           <div>
-            <h2 className="text-[20px] font-light leading-tight tracking-tight text-black md:text-[60px] md:leading-snug">
+            <h2 className="text-[16px] font-light leading-tight tracking-tight text-black md:text-[60px] md:leading-snug">
               {categories[currentIndex]?.name}
             </h2>
 
@@ -46,7 +46,7 @@ export default function CategoriesSection() {
             </button>
 
             <span
-              className="text-xs font-light tabular-nums text-black md:text-[16px]"
+              className="text-xs font-light tabular-nums text-black/50 md:text-[16px]"
               aria-live="polite"
             >
               {categories.length > 0 ? currentIndex + 1 : 0}

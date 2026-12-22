@@ -5,7 +5,7 @@ import ProjectCard from "@/features/portfolio/components/ProjectCard";
 export function ChallengesSection() {
   return (
     <section id="challenges" className="bg-white px-2.5  md:px-5 ">
-      <div className="relative  overflow-hidden bg-neutral-100 -mx-2.5  mb-5  h-[35vh] md:-mx-5 md:-py-20 md:mb-10 md:h-[55vh]  ">
+      <div className="relative  overflow-hidden bg-neutral-100 -mx-2.5  mb-5  h-[40vh] md:-mx-5 md:-py-20 md:mb-10 md:h-[55vh]  ">
         <Image
           src="/images/banners/challenges.svg"
           alt="A visual showcase of challenging creative projects"

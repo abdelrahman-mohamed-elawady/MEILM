@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export function OurStorySection() {
   return (
-    <section id="our-story" className="bg-white px-5 py-20  md:px-10 md:py-40">
+    <section id="our-story" className="bg-white px-10 py-20  md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
         {/* Image */}
         <div className="relative mx-auto aspect-[16/9] w-full overflow-hidden">
@@ -18,7 +18,7 @@ export function OurStorySection() {
 
         {/* Content */}
         <div className="mx-auto mt-9 max-w-2xl text-center md:mt-14">
-          <h2 className=" text-[26px] font-light tracking-[1px] text-neutral-900 sm:text-4xl md:text-5xl">
+          <h2 className=" text-[20px] font-light tracking-[1px] text-neutral-900 sm:text-4xl md:text-5xl">
             Made to Matter
           </h2>
 

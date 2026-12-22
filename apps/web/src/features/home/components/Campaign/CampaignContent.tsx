@@ -21,7 +21,7 @@ export default function CampaignContent({
         {heading}
       </h2>
 
-      <p className=" font-light mt-2 text-[15px] md:text-[17px]">
+      <p className=" font-light mt-2 text-[13px] md:text-[17px]">
         {description}
       </p>
 
