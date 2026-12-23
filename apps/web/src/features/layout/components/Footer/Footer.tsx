@@ -18,8 +18,8 @@ export function Footer() {
               Minimalism with Meaning
             </p>
             {/* Follow Us */}
-            <div className="space-y-4 text-sm font-light text-white/70">
-              <p className="font-light text-[16px] text-white mb-3 mt-3">
+            <div className="space-y-4  font-light text-white/70">
+              <p className="font-light text-[13px] text-white mb-3 mt-3">
                 Follow Us
               </p>
 
@@ -89,8 +89,8 @@ export function Footer() {
             </div>
 
             {/* Contact Us */}
-            <div className="space-y-3 pt-6 text-sm font-light text-white/70">
-              <p className="font-light text-[16px] text-white">Contact Us</p>
+            <div className="space-y-3 pt-6 text-[12px] font-light text-white/70">
+              <p className="font-light text-[13px] text-white">Contact Us</p>
 
               {/* WhatsApp */}
               <a

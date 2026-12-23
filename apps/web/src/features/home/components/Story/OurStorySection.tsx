@@ -5,7 +5,7 @@ export function OurStorySection() {
     <section id="our-story" className="bg-white px-10 py-20  md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
         {/* Image */}
-        <div className="relative mx-auto aspect-[16/9] w-full overflow-hidden">
+        <div className="relative mx-auto aspect-[16/10] w-full overflow-hidden">
           <Image
             src="/images/our-story.jpg"
             alt="MEILM Brand Philosophy"
@@ -22,7 +22,7 @@ export function OurStorySection() {
             Made to Matter
           </h2>
 
-          <p className="mx-auto mt-5 max-w-xl text-[13px] font-light leading-7 text-neutral-600 sm:text-sm md:mt-7 md:text-base md:leading-8">
+          <p className="mx-auto mt-5 max-w-xl text-[12px] font-light leading-7 text-neutral-600 sm:text-sm md:mt-7 md:text-base md:leading-8">
             Not more but better We believe meaningful design comes from clarity
             intention and simplicity
           </p>
