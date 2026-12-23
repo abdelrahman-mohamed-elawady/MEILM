@@ -21,13 +21,13 @@ export default function CampaignContent({
         {heading}
       </h2>
 
-      <p className=" font-light mt-3 text-[12px] md:text-[17px]">
+      <p className=" font-light mt-3 text-[13px] md:text-[17px]">
         {description}
       </p>
 
       <Link
         href={buttonLink}
-        className="border border-white  font-light tracking-widest uppercase transition-colors duration-300 hover:bg-white hover:text-black mt-4  px-10 py-2 text-[13px] md:mt-5 md:text-[12px] md:px-10 md:py-2 "
+        className="border border-white  font-light tracking-widest uppercase transition-colors duration-300 hover:bg-white hover:text-black mt-4  px-10 py-2 text-[10px] md:mt-5 md:text-[12px] md:px-10 md:py-2 "
       >
         {buttonText}
       </Link>

@@ -19,7 +19,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         />
       </div>
       <div className=" flex items-baseline justify-between  mt-1 gap-2  mt-2 md:gap-4">
-        <h2 className="text-black/80 font-light text-[14px] md:text-[16px]">{project.title}</h2>
+        <h2 className="text-black/80 font-light text-[11px] md:text-[16px]">{project.title}</h2>
        
       </div>
     </Link>

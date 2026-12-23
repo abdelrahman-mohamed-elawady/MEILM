@@ -8,7 +8,7 @@ export function ChallengesSection() {
       <div className="relative  overflow-hidden bg-neutral-100 -mx-2.5  mb-5  h-[45vh] md:-mx-5 md:-py-20 md:mb-10 md:h-[55vh]  ">
         <Image
           src="/images/banners/challenges.svg"
-          alt="A visual showcase of challenging creative projects"
+          alt=""
           fill
           priority
           sizes="100vw"
@@ -22,7 +22,7 @@ export function ChallengesSection() {
           </h1>
         </div>
 
-        <p className="max-w-xl text-[12px] leading-7 text-neutral-600 md:text-[16px]">
+        <p className="max-w-xl text-[13px] leading-7 text-neutral-600 md:text-[16px]">
           We embrace ideas that challenge us to think differently
         </p>
       </div>
